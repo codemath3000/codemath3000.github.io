@@ -23,9 +23,9 @@
   <meta property="og:image:alt" content="Benjamin Hadad, Member of Technical Staff at Mechanize, San Francisco">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='9' fill='%23f4efe3'/><text x='32' y='44' font-family='Georgia, Times New Roman, serif' font-size='33' font-weight='700' fill='%231c1813' text-anchor='middle'>BH</text></svg>">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..900,0..100,0..1;1,9..144,300..900,0..100,0..1&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap">
+  <link rel="preload" href="fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/fraunces-italic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/space-mono-400.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
   <noscript><style>.reveal,.reveal-stagger>*{opacity:1!important;transform:none!important}.ticker .track{animation:none!important;transform:none!important}</style></noscript>
   <script type="application/ld+json">
@@ -139,7 +139,10 @@
         </div>
         <figure class="hero-portrait">
           <div class="plate">
-            <img src="portrait.png" alt="Portrait of Benjamin Hadad" width="2048" height="2560" fetchpriority="high">
+            <picture>
+              <source type="image/webp" srcset="benjamin-hadad-512.webp 512w, benjamin-hadad-768.webp 768w, benjamin-hadad-1024.webp 1024w" sizes="330px">
+              <img src="portrait.png" alt="Portrait of Benjamin Hadad" width="2048" height="2560" fetchpriority="high">
+            </picture>
           </div>
         </figure>
       </div>
