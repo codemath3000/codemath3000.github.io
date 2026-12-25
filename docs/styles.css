@@ -666,8 +666,6 @@ html.is-scrolled .site-header {
 }
 .board-row.is-top .board-note { color: rgba(244, 239, 227, 0.82); }
 .board-row.is-top + .board-row.is-top { border-top: 1px solid rgba(244, 239, 227, 0.22); }
-.board-note a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.16em; }
-.board-note a:hover, .board-note a:focus-visible { color: var(--paper); }
 @media (max-width: 720px) {
   .board-row { grid-template-columns: 1fr; gap: 6px; padding-inline: 6px; }
   .board-when { order: -1; }
