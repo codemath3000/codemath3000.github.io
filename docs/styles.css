@@ -591,7 +591,8 @@ html.is-scrolled .site-header {
   letter-spacing: -0.01em;
 }
 .file h3 a { text-decoration: underline; text-decoration-color: var(--line-soft); text-decoration-thickness: 1px; text-underline-offset: 0.16em; transition: color 0.25s var(--ease); }
-.file h3 a:hover, .file h3 a:focus-visible { color: var(--spot); }
+.file h3 a:hover, .file h3 a:focus-visible, .file .date a:hover, .file .date a:focus-visible { color: var(--spot); }
+.file .date a { border-bottom: 1px solid var(--line-soft); transition: color 0.25s var(--ease); }
 .file .date {
   margin-top: 0.5em;
   font-family: var(--mono);
